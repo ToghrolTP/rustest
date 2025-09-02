@@ -1,0 +1,7 @@
+[target.aarch64-apple-darwin]
+linker = "aarch64-apple-darwin-gcc"
+ar = "aarch64-apple-darwin-ar"
+
+[target.x86_64-apple-darwin]
+linker = "x86_64-apple-darwin-gcc"
+ar = "x86_64-apple-darwin-ar"
